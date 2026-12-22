@@ -22,7 +22,11 @@
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+*.key
+*.p12
+*.pfx
 
 # debug
 npm-debug.log*
@@ -30,9 +34,35 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
-.env*.local
-.env
+# local env files (keep .env.example tracked)
+.env*
+!.env.example
+
+# telegram serverless & credentials / secrets
+.tgcloud/
+credentials/
+.credentials/
+secrets/
+.secrets/
+*.secret
+*.secrets
+*.credentials
+credentials.json
+*credentials*.json
+secrets.json
+*secrets*.json
+.npmrc
+.netrc
+
+# temporary files and editor/OS artifacts
+*.tmp
+*.temp
+tmp/
+temp/
+.idea/
+.vscode/
+*.swp
+*.swo
 
 # vercel
 .vercel
